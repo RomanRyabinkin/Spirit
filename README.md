@@ -1,10 +1,10 @@
-# AntiPidorandel: Private E2EE Messenger
+# Spirit: Private E2EE Messenger
 
 ## 🇬🇧 English
 
 > **Default branch**: `master` (all actual code and documentation live in this branch).
 
-**AntiPidorandel** is a privacy-first, invite-only messenger. The server acts as a **blind relay**: it stores and forwards only **encrypted envelopes** (E2EE). Content is never decrypted server-side, and server metadata is minimized.
+**Spirit** is a privacy-first, invite-only messenger. The server acts as a **blind relay**: it stores and forwards only **encrypted envelopes** (E2EE). Content is never decrypted server-side, and server metadata is minimized.
 
 ### Documentation
 
@@ -190,13 +190,13 @@ TBD — MIT
 
 
 
-# AntiPidorandel: Приватный E2EE-мессенджер
+# Spirit: Приватный E2EE-мессенджер
 
 ## 🇷🇺 Русский
 
 > **Ветка по умолчанию**: `master` (весь актуальный код и документация находятся в этой ветке).
 
-**AntiPidorandel** — приватный мессенджер. Сервер выступает как **«слепой» ретранслятор**: он хранит и пересылает только **зашифрованные конверты** (E2EE). Контент никогда не расшифровывается на сервере, а метаданные сведены к минимуму.
+**Spirit** — приватный мессенджер. Сервер выступает как **«слепой» ретранслятор**: он хранит и пересылает только **зашифрованные конверты** (E2EE). Контент никогда не расшифровывается на сервере, а метаданные сведены к минимуму.
 
 ### Документация
 
